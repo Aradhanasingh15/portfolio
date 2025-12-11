@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        /* BASIC RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            scroll-behavior: smooth;
+        }
+
+        /* HEADER */
+        header {
+            background: #222;
+            color: white;
+            padding: 50px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background: #333;
+            text-align: center;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: cyan;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 40px 20px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        p {
+            font-size: 18px;
+            color: #444;
+        }
+
+        /* PROJECT CARDS */
+        .project-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: scale(1.02);
+        }
+
+        /* CONTACT BUTTON */
+        button {
+            padding: 12px 25px;
+            background: #222;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #555;
+        }
+
+        #email {
+            margin-top: 15px;
+            font-size: 18px;
+            color: #222;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Aradhana Singh</h1>
+        <p>Web Developer | Data Science Student | Tech Learner</p>
+    </header>
+
+    <!-- NAV -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a student passionate about web development and programming. I love building simple websites, learning new technologies, and exploring JavaScript, Python, and AI tools. This portfolio is part of my practical exam and hosted on GitHub Pages.</p>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <p>✔ HTML  
+           ✔ CSS  
+           ✔ JavaScript  
+           ✔ Python  
+           ✔ Git & GitHub  
+           ✔ Basic Data Science  
+        </p>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>A responsive portfolio website created using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>JavaScript Mini Game</h3>
+            <p>A simple game demonstrating DOM and event handling in JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Data Science Project</h3>
+            <p>Analyzed a dataset and created visualizations using Python libraries.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <button onclick="showEmail()">Show Email</button>
+        <p id="email"></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Aradhana | All Rights Reserved
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function showEmail() {
+            document.getElementById("email").innerHTML = "Email: aradhana@example.com";
+        }
+    </script>
+
+</body>
+</html>
